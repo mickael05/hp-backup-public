@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HP Backup | Confidentialité</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f7f8f5; color: #192e2a; font: 1.05rem/1.65 system-ui, sans-serif }
+    header, main { max-width: 46rem; margin: auto; padding: 1.25rem clamp(1rem, 5vw, 3rem) }
+    header { border-bottom: 1px solid #bdcbc4 }
+    nav { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem }
+    a { color: #245c4e; text-underline-offset: .22em }
+    [aria-current] { font-weight: bold }
+    h1 { font: bold clamp(2.1rem, 7vw, 3.4rem)/1.13 Georgia, serif; margin-bottom: .4em }
+    h2 { font-size: 1.22rem; line-height: 1.35; margin: 1.7em 0 .45em }
+    p { margin: 0 0 1em }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>HP Backup</strong>
+    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a> <a href="confidentialite.html" aria-current="page">Confidentialité</a> <a href="conditions.html">Conditions</a></nav>
+  </header>
+  <main>
+    <h1>Politique de confidentialité</h1>
+    <p>Comment HP Backup traite les fichiers et utilise Google Drive.</p>
+    <h2>Quelles données quittent l’appareil ?</h2>
+    <p>Restic lit les fichiers sélectionnés et chiffre leur contenu ainsi que les métadonnées sauvegardées, dont les noms et chemins d’origine. Rclone transfère les objets du dépôt par une connexion chiffrée. Google Drive peut observer le compte utilisé, les identifiants, les tailles et les dates des objets stockés ainsi que les moments de transfert.</p>
+    <h2>À quoi sert l’autorisation Google ?</h2>
+    <p>Le propriétaire donne son accord sur Google. L’autorisation porte sur les fichiers créés par l’application ou que le propriétaire lui accorde explicitement. Rclone utilise cette autorisation pour lister, écrire, relire et supprimer les objets de sauvegarde. Il peut aussi consulter le quota de stockage du compte pour vérifier la place disponible.</p>
+    <h2>Avec qui les données sont-elles partagées ?</h2>
+    <p>Google Drive héberge les objets pour le compte du propriétaire. HP Backup utilise les données Google uniquement pour gérer ses sauvegardes personnelles. Il ne les vend pas et ne les communique pas à des annonceurs.</p>
+    <h2>Combien de temps les sauvegardes restent-elles sur Drive ?</h2>
+    <p>Les versions sont conservées selon la rétention choisie. Restic peut réutiliser les mêmes blocs pour plusieurs versions. Lors du nettoyage du dépôt, seuls les blocs devenus inutiles peuvent être éliminés. Les objets retirés peuvent encore être conservés dans la corbeille ou selon les règles de Google Drive.</p>
+    <h2>Comment retirer l’accès ou effacer les données ?</h2>
+    <p>Le propriétaire peut retirer l’autorisation HP Backup dans les connexions de son compte Google. Cela interrompt les futurs accès de l’application et laisse les sauvegardes existantes sur Drive. Pour les effacer définitivement, il peut supprimer le dossier de sauvegarde depuis Drive puis vider les éléments correspondants de la corbeille.</p>
+    <h2>Que collecte ce site ?</h2>
+    <p>Ces pages d’information ne contiennent ni formulaire, ni outil de mesure d’audience. GitHub Pages assure leur hébergement et peut journaliser des données techniques de connexion.</p>
+  </main>
+</body>
+</html>
